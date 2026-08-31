@@ -1,0 +1,48 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}About - Glowcare{% endblock %}
+
+{% block content %}
+
+<div class="about-content">
+
+    <div class="about-image">
+        <img src="{% static 'css/image/shalu.png' %}" alt="About Glowcare" width="250">
+    </div>
+
+    <div class="about-text">
+        <h1>About Glowcare</h1>
+
+        <p>Welcome to Glowcare - Your trusted skincare partner!</p>
+
+        <div class="about-details">
+
+            <div class="about-card">
+                <h3>💎 Our Mission</h3>
+                <p>To provide natural, effective skincare solutions for everyone.</p>
+            </div>
+
+            <div class="about-card">
+                <h3>🌟 Our Vision</h3>
+                <p>To make healthy, glowing skin accessible to all.</p>
+            </div>
+
+            <div class="about-card">
+                <h3>💚 Our Values</h3>
+                <p>Quality, Trust, and Natural Ingredients.</p>
+            </div>
+
+        </div>
+
+        <div class="about-features">
+            <span>✨ 100% Natural</span>
+            <span>🧪 Dermatologically Tested</span>
+            <span>🌿 Eco-Friendly</span>
+        </div>
+
+    </div>
+
+</div>
+
+{% endblock %}
